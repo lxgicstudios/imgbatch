@@ -1,0 +1,37 @@
+{
+  "name": "@lxgicstudios/imgbatch",
+  "version": "1.0.0",
+  "description": "Batch image processing. Resize, convert, optimize, watermark, and rename images. CLI tool for bulk operations.",
+  "main": "src/index.js",
+  "bin": {
+    "imgbatch": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "image",
+    "batch",
+    "resize",
+    "optimize",
+    "convert",
+    "watermark",
+    "cli"
+  ],
+  "author": "LXGIC Studios <lxgicstudios@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lxgicstudios/imgbatch.git"
+  },
+  "homepage": "https://github.com/lxgicstudios/imgbatch#readme",
+  "bugs": {
+    "url": "https://github.com/lxgicstudios/imgbatch/issues"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "sharp": "^0.33.2"
+  }
+}
